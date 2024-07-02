@@ -1,5 +1,5 @@
-Welcome to the etherwake wiki!
-
+# etherwake
+Wake Lan Devices
 
 ````
        etherwake (x86 Unicode) : Mon May 27 15:32 2024 1.0.04.006
